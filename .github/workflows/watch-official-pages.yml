@@ -1,0 +1,26 @@
+# Every morning at about 7:00 am India time, checks the official exam websites listed in data/watch-list.json.
+# If a page changed, it opens a GitHub Issue (you get an email). It never changes the website by itself.
+name: Watch official exam pages
+on:
+  schedule:
+    - cron: '37 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .watch-state
+          key: watch-state-${{ github.run_id }}
+          restore-keys: watch-state-
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node tools/watch-pages.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

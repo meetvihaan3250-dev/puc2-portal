@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meetvihaan3250-dev.github.io/puc2-portal/sitemap.xml

@@ -1,0 +1,292 @@
+[
+ {
+  "id": "jee-main",
+  "name": "JEE Main",
+  "url": "https://jeemain.nta.nic.in"
+ },
+ {
+  "id": "jee-adv",
+  "name": "JEE Advanced",
+  "url": "https://jeeadv.ac.in"
+ },
+ {
+  "id": "kcet",
+  "name": "KCET / UGCET",
+  "url": "https://cetonline.karnataka.gov.in/kea/"
+ },
+ {
+  "id": "comedk",
+  "name": "COMEDK UGET",
+  "url": "https://www.comedk.org"
+ },
+ {
+  "id": "bitsat",
+  "name": "BITSAT",
+  "url": "https://admissions.bits-pilani.ac.in"
+ },
+ {
+  "id": "viteee",
+  "name": "VITEEE",
+  "url": "https://viteee.vit.ac.in"
+ },
+ {
+  "id": "met",
+  "name": "MET (Manipal)",
+  "url": "https://manipal.edu"
+ },
+ {
+  "id": "aeee",
+  "name": "AEEE (Amrita)",
+  "url": "https://aeee.amrita.edu"
+ },
+ {
+  "id": "srmjeee",
+  "name": "SRMJEEE",
+  "url": "https://www.srmist.edu.in"
+ },
+ {
+  "id": "neet",
+  "name": "NEET UG",
+  "url": "https://neet.nta.nic.in"
+ },
+ {
+  "id": "afmc",
+  "name": "AFMC MBBS selection",
+  "url": "https://afmc.nic.in"
+ },
+ {
+  "id": "iat",
+  "name": "IISER Aptitude Test (IAT)",
+  "url": "https://www.iiseradmission.in"
+ },
+ {
+  "id": "nest",
+  "name": "NEST",
+  "url": "https://www.nestexam.in"
+ },
+ {
+  "id": "ugee",
+  "name": "IIIT Hyderabad UGEE",
+  "url": "https://ugadmissions.iiit.ac.in"
+ },
+ {
+  "id": "isi",
+  "name": "ISI Admission Test",
+  "url": "https://admission.isical.ac.in"
+ },
+ {
+  "id": "cmi",
+  "name": "CMI Entrance Exam",
+  "url": "https://www.cmi.ac.in/admissions/"
+ },
+ {
+  "id": "nata",
+  "name": "NATA",
+  "url": "https://www.nata.in"
+ },
+ {
+  "id": "uceed",
+  "name": "UCEED",
+  "url": "https://www.uceed.iitb.ac.in"
+ },
+ {
+  "id": "nid",
+  "name": "NID DAT",
+  "url": "https://admissions.nid.edu"
+ },
+ {
+  "id": "cuet",
+  "name": "CUET UG",
+  "url": "https://cuet.nta.nic.in"
+ },
+ {
+  "id": "nda",
+  "name": "NDA",
+  "url": "https://upsc.gov.in"
+ },
+ {
+  "id": "icar",
+  "name": "Agriculture admissions",
+  "url": "https://icar.org.in"
+ },
+ {
+  "id": "mhtcet",
+  "name": "MHT CET",
+  "url": "https://cetcell.mahacet.org"
+ },
+ {
+  "id": "wbjee",
+  "name": "WBJEE",
+  "url": "https://wbjeeb.nic.in"
+ },
+ {
+  "id": "keam",
+  "name": "KEAM",
+  "url": "https://cee.kerala.gov.in"
+ },
+ {
+  "id": "ap-eapcet",
+  "name": "AP EAPCET",
+  "url": "https://cets.apsche.ap.gov.in"
+ },
+ {
+  "id": "tg-eapcet",
+  "name": "TG EAPCET",
+  "url": "https://eapcet.tgche.ac.in"
+ },
+ {
+  "id": "clat",
+  "name": "CLAT",
+  "url": "https://consortiumofnlus.ac.in"
+ },
+ {
+  "id": "ipmat",
+  "name": "IPMAT (IIM Indore)",
+  "url": "https://www.iimidr.ac.in"
+ },
+ {
+  "id": "nchm",
+  "name": "NCHM JEE",
+  "url": "https://exams.nta.nic.in/nchm-jee/"
+ },
+ {
+  "id": "nift",
+  "name": "NIFT Entrance",
+  "url": "https://exams.nta.nic.in/niftee/"
+ },
+ {
+  "id": "imucet",
+  "name": "IMU CET (Merchant Navy)",
+  "url": "https://www.imu.edu.in"
+ },
+ {
+  "id": "ipmat-rohtak",
+  "name": "IPMAT Rohtak",
+  "url": "https://www.iimrohtak.ac.in"
+ },
+ {
+  "id": "jipmat",
+  "name": "JIPMAT",
+  "url": "https://exams.nta.nic.in/jipmat/"
+ },
+ {
+  "id": "defence-tech",
+  "name": "Army TES & Navy B.Tech entry",
+  "url": "https://joinindianarmy.nic.in"
+ },
+ {
+  "id": "aiims-nursing",
+  "name": "AIIMS B.Sc Nursing",
+  "url": "https://www.aiimsexams.ac.in"
+ },
+ {
+  "id": "ca-foundation",
+  "name": "CA Foundation",
+  "url": "https://www.icai.org"
+ },
+ {
+  "id": "christ",
+  "name": "Christ University Entrance",
+  "url": "https://christuniversity.in"
+ },
+ {
+  "id": "kseab",
+  "name": "Karnataka II PUC Board",
+  "url": "https://kseab.karnataka.gov.in"
+ },
+ {
+  "id": "cbse",
+  "name": "CBSE Class 12",
+  "url": "https://www.cbse.gov.in"
+ },
+ {
+  "id": "josaa",
+  "name": "JoSAA",
+  "url": "https://josaa.nic.in"
+ },
+ {
+  "id": "csab",
+  "name": "CSAB Special Rounds",
+  "url": "https://csab.nic.in"
+ },
+ {
+  "id": "mcc",
+  "name": "MCC NEET UG",
+  "url": "https://mcc.nic.in"
+ },
+ {
+  "id": "tg-couns",
+  "name": "TG EAPCET counselling",
+  "url": "https://tgeapcet.nic.in"
+ },
+ {
+  "id": "knruhs",
+  "name": "Telangana NEET counselling",
+  "url": "https://knruhs.telangana.gov.in"
+ },
+ {
+  "id": "tnea",
+  "name": "TNEA",
+  "url": "https://www.tneaonline.org"
+ },
+ {
+  "id": "tn-med",
+  "name": "Tamil Nadu NEET counselling",
+  "url": "https://tnmedicalselection.net"
+ },
+ {
+  "id": "cseet",
+  "name": "CSEET",
+  "url": "https://www.icsi.edu"
+ },
+ {
+  "id": "cma-fdn",
+  "name": "CMA Foundation",
+  "url": "https://icmai.in"
+ },
+ {
+  "id": "acet",
+  "name": "ACET",
+  "url": "https://www.actuariesindia.org"
+ },
+ {
+  "id": "ailet",
+  "name": "AILET",
+  "url": "https://nationallawuniversitydelhi.in"
+ },
+ {
+  "id": "igrua",
+  "name": "IGRUA Entrance",
+  "url": "https://igrua.gov.in"
+ },
+ {
+  "id": "sat",
+  "name": "SAT",
+  "url": "https://satsuite.collegeboard.org"
+ },
+ {
+  "id": "act",
+  "name": "ACT",
+  "url": "https://www.act.org"
+ },
+ {
+  "id": "jlpt",
+  "name": "JLPT",
+  "url": "https://www.jlpt.jp/e/"
+ },
+ {
+  "id": "eju",
+  "name": "EJU",
+  "url": "https://www.jasso.go.jp/en/ryugaku/eju/"
+ },
+ {
+  "id": "ucas",
+  "name": "UCAS (UK)",
+  "url": "https://www.ucas.com"
+ },
+ {
+  "id": "mext",
+  "name": "MEXT Scholarship (UG)",
+  "url": "https://www.in.emb-japan.go.jp/Education/Undergraduate_Student.html"
+ }
+]

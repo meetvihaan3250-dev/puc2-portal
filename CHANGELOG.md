@@ -1,5 +1,13 @@
 # PUC 2 Portal: changelog
 
+## Faster site, editable exam dates and daily official-page alerts (29 Dec 2026, afternoon)
+- **Faster first load:** the home page is now about 0.8 MB instead of 5.2 MB. Each lab is its own file (`labs/`) and downloads when you open it. After the first visit all labs are saved in the background, so offline mode works as before. The labs themselves are unchanged.
+- **Edit exam dates without a rebuild:** all Exam Central data is in `data/exams.json`. Edit it on GitHub and the site shows the change within minutes. If the file has a mistake, the site ignores it and keeps the last good data. See HOW-TO-EDIT-EXAM-DATES.md.
+- **Automatic check of the file:** every change to `data/exams.json` is checked on GitHub (Actions → "Check exam data"). If there's a problem, GitHub emails you.
+- **Daily alerts:** every morning at about 7 am India time, GitHub opens the official website of each exam (`data/watch-list.json`). If its exam-related text changed, you get an email through a GitHub Issue. It never changes dates by itself.
+- **Search and sharing:** `sitemap.xml`, `robots.txt` and share-preview tags (title, description, image) for WhatsApp and Instagram.
+- Offline cache version raised to v29.
+
 ## Exam Central: counselling, study abroad, calendar and scholarships (29 Dec 2026)
 - **Add to calendar.** Every exam page with announced dates has an "Add these dates to my calendar" button. It downloads a calendar file (works offline) that opens in Google Calendar, Apple Calendar or Outlook, with reminders 3 days and 1 day before each last date. Each upcoming date also has a "+ Google Calendar" link. On the Exam Central home page, "Add my saved exams to my calendar" puts all your ☆ saved exams in one file.
 - **Counselling & seat allotment, as their own entries (11):** JoSAA, CSAB special rounds, MCC (NEET UG All India Quota), KEA counselling, COMEDK counselling, Telangana EAPCET counselling and Telangana NEET counselling (KNRUHS), Maharashtra engineering CAP and Maharashtra NEET counselling, TNEA (Tamil Nadu, no entrance exam) and Tamil Nadu NEET counselling. Each explains how rounds, choice filling and reporting work. 2027 dates are not announced yet, so each shows last year's dates for reference only.
