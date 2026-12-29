@@ -1,0 +1,19 @@
+PUC II Virtual Science Lab - installable app
+============================================
+
+This folder is the whole website. Keep all the files together:
+  index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, desktop-fx.js
+
+1. Put the folder on any https website host (for example GitHub Pages, Netlify or Cloudflare Pages).
+   Installing and offline use only work over https (or on http://localhost while testing).
+2. Open the site once in Chrome or Edge (phone or computer). It saves itself for offline use;
+   a message says "Ready to use offline".
+3. Install it:
+   - Phone (Android, Chrome): menu > "Add to Home screen" / "Install app".
+   - iPhone (Safari): Share > "Add to Home Screen".
+   - Computer (Chrome/Edge): the install icon in the address bar.
+4. After that the labs and Exam Central open without internet.
+   Videos, music, outside websites and Python in the CS lab (first time only) need internet.
+
+desktop-fx.js holds the desktop-only animations. Phones and tablets never download it.
+When a new version is uploaded, the app shows "A new version of the lab is ready" with a Reload button.
