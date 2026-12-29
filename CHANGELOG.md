@@ -1,5 +1,10 @@
 # PUC 2 Portal: changelog
 
+## Belagavi colleges (29 Dec 2026, night)
+- 8 more Belagavi colleges in the College Finder, each with its official website checked today: KLS Gogte Institute of Technology, KLE Technological University (Dr. M.S. Sheshgiri Campus), Jain College of Engineering, Angadi Institute of Technology and Management, Maratha Mandal's Engineering College, KLE Lingaraj College, KLE Raja Lakhamgouda Science College and KLE B.V. Bellad Law College. With VTU, Rani Channamma University and KAHER, that makes 11.
+- New **Belagavi** quick button in the College Finder.
+- Not added yet: Belagavi Institute of Medical Sciences (its government website wouldn't open today) and Raja Lakhamgouda Law College (the web address listed for it now shows an unrelated, unsafe site).
+
 ## Faster site, editable exam dates and daily official-page alerts (29 Dec 2026, afternoon)
 - **Faster first load:** the home page is now about 0.8 MB instead of 5.2 MB. Each lab is its own file (`labs/`) and downloads when you open it. After the first visit all labs are saved in the background, so offline mode works as before. The labs themselves are unchanged.
 - **Edit exam dates without a rebuild:** all Exam Central data is in `data/exams.json`. Edit it on GitHub and the site shows the change within minutes. If the file has a mistake, the site ignores it and keeps the last good data. See HOW-TO-EDIT-EXAM-DATES.md.
