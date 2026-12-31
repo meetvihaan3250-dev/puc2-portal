@@ -4,6 +4,8 @@
 - JEE Main 2027 Session 1: the exam city slip is out on the official website (admit card 13 Jan; exams 20–24 and 28 Jan).
 - NATA 2027: the official website says registration will start soon; no dates yet.
 - Checked and not changed: NEET UG (no 2027 dates yet), JoSAA, CSAB, MCC, KEAM, WBJEE, KNRUHS, Tamil Nadu medical, ICAI — only menus, counters or old-cycle notices changed.
+- Latest updates now always shows the newest news first (the JEE Main city slip news was 6th in the list).
+- Phone: exam date tables no longer split words in the middle; each date is shown as its own small card.
 - The daily alert now ignores "Last updated" lines, visitor counters, clocks and bare dates, so emails only come for real news.
 
 ## Belagavi colleges (29 Dec 2026, night)

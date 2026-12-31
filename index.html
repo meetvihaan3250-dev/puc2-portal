@@ -1673,6 +1673,18 @@ html:not(.lm) .cp .cp-crumb a{color:var(--text2)!important}
 .cp-regs a[aria-current="true"]{background:var(--sel);color:#fff!important}
 .cp-regs a[aria-current="true"] span{color:var(--text)}
 @media (max-width:760px){.cp-regs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.cp-regs a{flex:0 0 auto}}
+/* date tables: never split normal words in the middle (only very long links/codes may wrap) */
+.dsec table.dt td,.dsec table.dt th{overflow-wrap:break-word;word-break:normal;hyphens:manual}
+@media (max-width:600px){
+ .dsec table.dt.dates thead{display:none}
+ .dsec table.dt.dates,.dsec table.dt.dates tbody,.dsec table.dt.dates tr{display:block;width:100%}
+ .dsec table.dt.dates tr{padding:10px 12px;border-bottom:1.5px solid var(--line,rgba(27,25,64,.18))}
+ .dsec table.dt.dates tr:last-child{border-bottom:0}
+ .dsec table.dt.dates td{display:block;border:0!important;padding:2px 0!important}
+ .dsec table.dt.dates td:first-child{font-weight:700;margin-bottom:2px}
+ .dsec table.dt.dates td:nth-child(2){display:inline-block;margin-right:10px}
+ .dsec table.dt.dates td:nth-child(3){display:inline-block}
+}
 </style>
 <script>try{var a=JSON.parse(localStorage.getItem('pucA11y')||'{}');var h=document.documentElement;if(a.rm)h.classList.add('rm');if(a.lt)h.classList.add('lt');if(a.hc)h.classList.add('hc');if(a.lm!==false){h.classList.add('lm');var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#E6E6EE';}}catch(e){}document.documentElement.classList.add('js');</script>
 </head>
@@ -3710,7 +3722,7 @@ function match(e){
 }
 
 /* ---------- HOME ---------- */
-function renderNews(){ const el=$('#ecNews'); if(!el) return; const N=(X.NEWS||[]).filter(n=>X.E.some(e=>e.id===n.id));
+function renderNews(){ const el=$('#ecNews'); if(!el) return; const N=(X.NEWS||[]).filter(n=>X.E.some(e=>e.id===n.id)).map((n,k)=>[n,k]).sort((a,b)=>(b[0].d||'').localeCompare(a[0].d||'')||a[1]-b[1]).map(x=>x[0]); /* newest first */
  el.innerHTML=N.map(n=>{ const e=X.E.find(x=>x.id===n.id); return `<li><button type="button" data-go="${esc(n.id)}"><time datetime="${n.d}">${fd(n.d)}</time><span class="nwt"><strong class="nwn">${esc(e.name)}</strong> ${esc(n.t)}</span><span class="nwa" aria-hidden="true">→</span></button></li>`; }).join('');
  el.closest('section').hidden=!N.length; }
 function renderSavedChip(){const b=$('#ecSaved');if(!b)return;const n=SV.get().filter(id=>X.E.some(e=>e.id===id)).length;b.setAttribute('aria-pressed',F.saved);b.innerHTML=starSVG+`Saved exams <span class="cn">${n}</span>`;b.disabled=!n&&!F.saved;}
@@ -3826,7 +3838,7 @@ function renderDetail(id,anchor){
  let b='';
  b+=sec(0,L.x,`<dl class="kv"><dt>What it is</dt><dd>${esc(o.what)}</dd><dt>Courses offered</dt><dd>${esc(o.courses)}</dd><dt>Institutions</dt><dd>${esc(o.inst)}</dd><dt>Who should consider it</dt><dd>${esc(o.who)}</dd><dt>Streams</dt><dd>${e.streams.join(' · ')}</dd><dt>Conducted by</dt><dd>${esc(e.body)}</dd></dl>`);
  b+=sec(1,L.o,`<ul>${e.elig.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="dnote">This is a summary. The <b>official information bulletin</b> for ${e.cycle} is the final word on eligibility — <a class="olink" href="${esc(e.site)}" target="_blank" rel="noopener noreferrer">open the official website ↗</a></div>`);
- b+=sec(2,L.o,`<table class="dt"><thead><tr><th>Event</th><th>Date</th><th>Status</th></tr></thead><tbody>${e.dates.map(v=>`<tr><td>${esc(v.ev)}</td><td>${v.d?(v.open?'Open since '+fd(v.d):fr(v.d,v.d2)):'—'}${v.d&&!v.open&&daysTo(v.d2||v.d)<0?' <small>(over)</small>':''}${v.d&&v.conf!=='awaiting'&&v.kind!=='notice'&&!v.open&&daysTo(v.d2||v.d)>=0?` <a class="gcal" href="${esc(gcal(e,v))}" target="_blank" rel="noopener noreferrer" aria-label="Add ${esc(v.ev)} to Google Calendar">+ Google Calendar</a>`:''}</td><td><span class="cf ${v.conf}">${CONF[v.conf]}</span></td></tr>`).join('')}</tbody></table>${calDates(e).length?`<div class="calbar"><button type="button" class="xbtn" data-ics="${esc(e.id)}">Add these dates to my calendar</button><span>Downloads a calendar file (works offline) with reminders 3 days and 1 day before each last date. Open it in Google Calendar, Apple Calendar or Outlook.</span></div>`:''}<div class="dnote">${esc(e.dateNote)}<br><b>Last verified:</b> ${fd(e.verified)}. Dates can change — confirm on the official website before acting.</div>`);
+ b+=sec(2,L.o,`<table class="dt dates"><thead><tr><th>Event</th><th>Date</th><th>Status</th></tr></thead><tbody>${e.dates.map(v=>`<tr><td>${esc(v.ev)}</td><td>${v.d?(v.open?'Open since '+fd(v.d):fr(v.d,v.d2)):'—'}${v.d&&!v.open&&daysTo(v.d2||v.d)<0?' <small>(over)</small>':''}${v.d&&v.conf!=='awaiting'&&v.kind!=='notice'&&!v.open&&daysTo(v.d2||v.d)>=0?` <a class="gcal" href="${esc(gcal(e,v))}" target="_blank" rel="noopener noreferrer" aria-label="Add ${esc(v.ev)} to Google Calendar">+ Google Calendar</a>`:''}</td><td><span class="cf ${v.conf}">${CONF[v.conf]}</span></td></tr>`).join('')}</tbody></table>${calDates(e).length?`<div class="calbar"><button type="button" class="xbtn" data-ics="${esc(e.id)}">Add these dates to my calendar</button><span>Downloads a calendar file (works offline) with reminders 3 days and 1 day before each last date. Open it in Google Calendar, Apple Calendar or Outlook.</span></div>`:''}<div class="dnote">${esc(e.dateNote)}<br><b>Last verified:</b> ${fd(e.verified)}. Dates can change — confirm on the official website before acting.</div>`);
  b+=sec(3,L.x,`<ol class="steps">${applySteps(e).map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`);
  b+=sec(4,L.x,`<ul>${e.docs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="dnote">The exact list, sizes and formats are in the official bulletin.</div>`);
  b+=sec(5,L.o,`<table class="dt"><tbody>${e.pattern.rows.map(r=>`<tr><th style="width:34%">${esc(r[0])}</th><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table>${e.pattern.note?`<div class="dnote">${esc(e.pattern.note)}</div>`:''}<p>${e.cat==='couns'?'Official counselling rules':'Official syllabus and pattern'}: <a class="olink" href="${esc(e.site)}" target="_blank" rel="noopener noreferrer">${esc(e.site.replace(/^https?:\/\//,''))} ↗</a></p>`);
