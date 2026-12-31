@@ -9,11 +9,13 @@ const state = existsSync(FILE) ? JSON.parse(readFileSync(FILE, 'utf8')) : {};
 const first = !Object.keys(state).length;
 // keep only lines that look like exam news, so menus, counters and adverts do not trigger alerts
 const KEEP = /(20(2[6-9]|3\d))|notif|admit|hall ticket|result|registr|schedule|counsel|apply|application|last date|deadline|allot|answer key|exam date|brochure/i;
+// lines that change every day without news: "Last updated", visitor counters, bare dates and clocks
+const NOISE = /last updated|visitor (no|count)|^\W*\d{1,2}[.\/-]\d{1,2}[.\/-]\d{2,4}\W*$|\d{1,2}:\d{2}:\d{2}|as on \d/i;
 const text = html => html
   .replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ')
   .replace(/<(br|p|div|li|tr|h\d|a)\b[^>]*>/gi, '\n').replace(/<[^>]+>/g, ' ')
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#\d+;|&\w+;/g, ' ')
-  .split('\n').map(l => l.replace(/\s+/g, ' ').trim()).filter(l => l.length > 3 && l.length < 400 && KEEP.test(l))
+  .split('\n').map(l => l.replace(/\s+/g, ' ').trim()).filter(l => l.length > 3 && l.length < 400 && KEEP.test(l) && !NOISE.test(l))
   .filter((l, i, a) => a.indexOf(l) === i).sort().join('\n');
 const changed = [], failed = [];
 for (const w of LIST) {

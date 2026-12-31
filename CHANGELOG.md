@@ -1,5 +1,11 @@
 # PUC 2 Portal: changelog
 
+## Exam updates from the daily alerts (31 Dec 2026)
+- JEE Main 2027 Session 1: the exam city slip is out on the official website (admit card 13 Jan; exams 20–24 and 28 Jan).
+- NATA 2027: the official website says registration will start soon; no dates yet.
+- Checked and not changed: NEET UG (no 2027 dates yet), JoSAA, CSAB, MCC, KEAM, WBJEE, KNRUHS, Tamil Nadu medical, ICAI — only menus, counters or old-cycle notices changed.
+- The daily alert now ignores "Last updated" lines, visitor counters, clocks and bare dates, so emails only come for real news.
+
 ## Belagavi colleges (29 Dec 2026, night)
 - 8 more Belagavi colleges in the College Finder, each with its official website checked today: KLS Gogte Institute of Technology, KLE Technological University (Dr. M.S. Sheshgiri Campus), Jain College of Engineering, Angadi Institute of Technology and Management, Maratha Mandal's Engineering College, KLE Lingaraj College, KLE Raja Lakhamgouda Science College and KLE B.V. Bellad Law College. With VTU, Rani Channamma University and KAHER, that makes 11.
 - New **Belagavi** quick button in the College Finder.

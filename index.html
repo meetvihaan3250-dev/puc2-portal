@@ -1858,7 +1858,7 @@ html:not(.lm) .cp .cp-crumb a{color:var(--text2)!important}
    'awaiting' = not announced (no date is shown). Nothing here is a guess. Always confirm on the official website. */
 (function(){
 'use strict';
-const VERIFIED='2026-12-28'; /* newest check; each exam keeps its own 'verified' date (exams not re-checked show their older date) */
+const VERIFIED='2026-12-31'; /* newest check; each exam keeps its own 'verified' date (exams not re-checked show their older date) */
 const CATS={eng:'Engineering',state:'Other state CETs',med:'Medical & health',sci:'Science & research',arch:'Architecture & design',uni:'University & defence',pro:'Law, management & more',board:'Board examinations'};
 
 /* shared building blocks */
@@ -1931,11 +1931,11 @@ const E=[];
 const add=o=>E.push(Object.assign({verified:'2026-12-19',cycle:'2027'},o));
 
 /* ---------- Engineering ---------- */
-add({verified:'2026-12-28',id:'jee-main',name:'JEE Main',full:'Joint Entrance Examination (Main) 2027',body:'National Testing Agency (NTA)',cat:'eng',streams:['PCM','PCMB'],site:'https://jeemain.nta.nic.in',
+add({verified:'2026-12-31',id:'jee-main',name:'JEE Main',full:'Joint Entrance Examination (Main) 2027',body:'National Testing Agency (NTA)',cat:'eng',streams:['PCM','PCMB'],site:'https://jeemain.nta.nic.in',
  summary:'Gateway to NITs, IIITs and other centrally funded institutes; also the qualifying exam for JEE Advanced. Two sessions; your best score counts.',
  overview:{what:'A national computer-based test conducted twice a year (January and April). Paper 1 is for B.E./B.Tech; Paper 2 (2A/2B) is for B.Arch and B.Planning.',courses:'B.E./B.Tech at NITs, IIITs, GFTIs; many state and private colleges also accept JEE Main scores. Paper 1 also decides who may write JEE Advanced.',inst:'NITs, IIITs and other government-funded technical institutes (through JoSAA/CSAB); several private universities and some state counselling systems.',who:'PCM students aiming for national engineering colleges; anyone planning to write JEE Advanced for the IITs.'},
  elig:['Passed Class 12 (or equivalent), or appearing in 2027. NTA allows candidates who passed Class 12 in 2025 or 2026, or appear in 2027 — confirm in the 2027 bulletin.','Paper 1 (B.E./B.Tech): Physics and Mathematics compulsory in Class 12, plus Chemistry/Biology/Biotechnology/a technical vocational subject — check the bulletin.','No age limit is fixed by NTA for JEE Main, but the institutes you apply to may have their own rules.','For admission to NITs/IIITs through JoSAA: at least 75% in Class 12 (65% for SC/ST) or a place in the top 20 percentile of your board — this is a JoSAA admission rule, not an exam-writing rule.'],
- dates:[{ev:'Session 1 registration',d:'2026-10-24',d2:'2026-11-22',kind:'reg',conf:'official'},{ev:'Session 1 late application (₹500 extra)',d:'2026-11-23',d2:'2026-11-26',kind:'reg',conf:'official'},{ev:'Session 1 correction window',d:'2026-11-27',d2:'2026-11-29',kind:'corr',conf:'official'},{ev:'Session 1 exam city slip',d:'2026-12-30',kind:'admit',conf:'official'},{ev:'Session 1 admit card',d:'2027-01-13',kind:'admit',conf:'official'},{ev:'Session 1 exam (20–24 & 28 Jan)',d:'2027-01-20',d2:'2027-01-28',kind:'exam',conf:'official'},{ev:'Session 2 registration',d:'2027-01-05',d2:'2027-02-03',kind:'reg',conf:'official'},{ev:'Session 2 correction window',d:'2027-02-08',d2:'2027-02-10',kind:'corr',conf:'official'},{ev:'Session 2 exam city slip',d:'2027-03-12',kind:'admit',conf:'official'},{ev:'Session 2 admit card',d:'2027-03-25',kind:'admit',conf:'official'},{ev:'Session 2 exam',d:'2027-04-02',d2:'2027-04-07',kind:'exam',conf:'official'},{ev:'Results',kind:'result',conf:'awaiting'},{ev:'JoSAA counselling',kind:'couns',conf:'awaiting'}],
+ dates:[{ev:'Session 1 registration',d:'2026-10-24',d2:'2026-11-22',kind:'reg',conf:'official'},{ev:'Session 1 late application (₹500 extra)',d:'2026-11-23',d2:'2026-11-26',kind:'reg',conf:'official'},{ev:'Session 1 correction window',d:'2026-11-27',d2:'2026-11-29',kind:'corr',conf:'official'},{ev:'Session 1 exam city slip (released — download it on the JEE Main website)',d:'2026-12-30',kind:'admit',conf:'official'},{ev:'Session 1 admit card',d:'2027-01-13',kind:'admit',conf:'official'},{ev:'Session 1 exam (20–24 & 28 Jan)',d:'2027-01-20',d2:'2027-01-28',kind:'exam',conf:'official'},{ev:'Session 2 registration',d:'2027-01-05',d2:'2027-02-03',kind:'reg',conf:'official'},{ev:'Session 2 correction window',d:'2027-02-08',d2:'2027-02-10',kind:'corr',conf:'official'},{ev:'Session 2 exam city slip',d:'2027-03-12',kind:'admit',conf:'official'},{ev:'Session 2 admit card',d:'2027-03-25',kind:'admit',conf:'official'},{ev:'Session 2 exam',d:'2027-04-02',d2:'2027-04-07',kind:'exam',conf:'official'},{ev:'Results',kind:'result',conf:'awaiting'},{ev:'JoSAA counselling',kind:'couns',conf:'awaiting'}],
  dateNote:'Session 1 dates are from NTA\'s notice of 24 Oct 2026 and the 2027 information bulletin. NTA states that dates can be revised — check jeemain.nta.nic.in before every step.',
  docs:DOCS_BASIC,
  pattern:{rows:[['Mode','Computer-based test'],['Paper 1','Physics, Chemistry, Mathematics — 25 questions each (20 MCQ + 5 numerical answer), all compulsory'],['Marks','300 (Paper 1); +4 for correct, −1 for wrong (check the bulletin for the numerical-answer rule)'],['Duration','3 hours (Paper 1)'],['Syllabus','Published by NTA with the bulletin; based on Class 11–12 PCM']],note:'Pattern as in the 2026 and 2027 bulletins. Confirm the latest pattern in the official bulletin.'},
@@ -2194,12 +2194,12 @@ add({id:'cmi',name:'CMI Entrance Exam',full:'Chennai Mathematical Institute — 
  colleges:pickC('cmi'),cut:[],sources:[{t:'CMI admissions',u:'https://www.cmi.ac.in/admissions/'}]});
 
 /* ---------- Architecture & design ---------- */
-add({verified:'2026-12-25',id:'nata',name:'NATA',full:'National Aptitude Test in Architecture 2027',body:'Council of Architecture (CoA)',cat:'arch',streams:['PCM','PCMB'],site:'https://www.nata.in',
+add({verified:'2026-12-31',id:'nata',name:'NATA',full:'National Aptitude Test in Architecture 2027',body:'Council of Architecture (CoA)',cat:'arch',streams:['PCM','PCMB'],site:'https://www.nata.in',
  summary:'Aptitude test required for B.Arch admission in most architecture colleges (including Karnataka B.Arch through KEA/COMEDK).',
  overview:{what:'A drawing + aptitude test conducted in several sessions; best score counts as per rules.',courses:'5-year B.Arch.',inst:'Architecture colleges across India that admit through NATA (state counselling, private colleges).',who:'Students who like drawing, design and buildings.'},
  elig:['Class 12 with Physics, Chemistry and Mathematics (or a diploma as notified) and the marks required by CoA for B.Arch admission — check the 2027 brochure.'],
  dates:[{ev:'NATA 2027 brochure & registration',kind:'reg',conf:'awaiting'},{ev:'NATA 2027 tests',kind:'exam',conf:'awaiting'}],
- dateNote:'Not announced. (2026: Phase 1 on weekends from 4 Apr to 13 Jun; Phase 2 on 7–8 Aug 2026.)',
+ dateNote:'Not announced. On 31 Dec 2026 the NATA website said NATA 2027 registration will "commence soon" — no dates yet. (2026: Phase 1 on weekends from 4 Apr to 13 Jun; Phase 2 on 7–8 Aug 2026.)',
  docs:DOCS_BASIC,pattern:{rows:[['Total','200 marks (recent pattern)'],['Duration','3 hours: Part A drawing (90 min), Part B aptitude (90 min) — recent pattern']],note:'Confirm in the 2027 brochure.'},
  prep:[{t:'NATA official site',u:'https://www.nata.in',d:''},{t:'Council of Architecture',u:'https://www.coa.gov.in',d:'Approved colleges.'}],
  video:{id:'KaoFFn1LgC0',title:'NATA 2027 Complete Guide | Eligibility, Syllabus, Fees, Colleges & Preparation Tips',ch:'PW Design & Arch',desc:'NATA eligibility, syllabus and preparation for 2027.'},
@@ -2540,7 +2540,8 @@ add({id:'cbse',name:'CBSE Class 12',full:'CBSE Class 12 Board Examinations 2027'
 const NEWS=[
  {d:'2026-12-28',id:'bitsat',t:'BITSAT 2027 application form is now live on the BITS admissions site (B.E., M.Sc., B.Pharm). Last date and exam dates are not announced yet.'},
  {d:'2026-12-28',id:'neet',t:'NEET UG 2027: the Nilekani task force report is due today (28 Dec). Reports say NTA will announce dates by the end of January 2027 once the mode is decided. Nothing official yet.'},
- {d:'2026-12-28',id:'jee-main',t:'JEE Main 2027 Session 1: the exam city slip is due on 30 Dec 2026; admit card on 13 Jan 2027.'},
+ {d:'2026-12-31',id:'jee-main',t:'JEE Main 2027 Session 1: the exam city slip is out — log in on jeemain.nta.nic.in to see your exam city. Admit card on 13 Jan 2027; exams 20–24 and 28 Jan.'},
+ {d:'2026-12-31',id:'nata',t:'NATA 2027: the official website says registration will start soon. Dates are not announced yet.'},
  {d:'2026-12-24',id:'kcet',t:'KCET 2027 schedule announced: applications from 10 Jan 2027, exam on 16–17 Apr 2027 (Kannada test 15 Apr).'},
  {d:'2026-12-22',id:'isi',t:'ISI Admission Test 2027 will be held on 9 May 2027.'},
  {d:'2026-12-18',id:'clat',t:'CLAT 2027 results are out. Counselling registration closes on 28 Dec 2026 (10 pm); first allotment list on 7 Jan 2027.'},
